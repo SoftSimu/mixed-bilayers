@@ -12,9 +12,9 @@ Trajectory data will be available upon acceptance of the manuscript.
 
 - **Preprint:**
 - **Movies**
-    - [Movie 1]()
-    - [Movie 2]()
-    - [Movie 3:]()
+    - [Movie 1](./movies/Ld_splayed-CHOL_interaction.mp4)
+    - [Movie 2](./movies/Ldc-CHOL_interaction.mp4)
+    - [Movie 3:](./movies/Lo-CHOL_interactin.mp4)
 
 **See also:** 
 
